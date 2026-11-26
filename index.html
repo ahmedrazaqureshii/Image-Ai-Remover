@@ -269,7 +269,7 @@
   .nav-tools{position:relative;display:inline-flex;align-items:center}
   .nav-tools-toggle{color:#000000;text-decoration:none;font-weight:700;font-size:14.5px;padding:6px 8px 6px 2px;border-radius:999px;transition:box-shadow .18s ease;background:transparent;border:none;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:6px;line-height:1.35}
   .nav-tools-toggle:hover,.nav-tools-toggle:focus,.nav-tools-toggle:focus-visible,.nav-tools-toggle:active{text-decoration:none;text-shadow:none;color:#000000;box-shadow:0 8px 14px -6px rgba(0,0,0,0.22),0 2px 6px -2px rgba(0,0,0,0.10)}
-  .nav-tools-caret{font-size:10px;line-height:1;transition:transform .18s ease}
+  .nav-tools-caret{font-size:24px;font-weight:900;color:#000000;line-height:1;transition:transform .18s ease}
   .nav-tools.open .nav-tools-caret{transform:rotate(180deg)}
   .tools-dropdown{display:none;position:absolute;top:100%;left:0;min-width:320px;max-width:min(360px,calc(100vw - 32px));background:#ffffff;color:#000000;border:1px solid #000000;border-radius:12px;box-shadow:0 16px 36px rgba(0,0,0,0.16),0 3px 10px rgba(0,0,0,0.08);padding:8px;z-index:90;flex-direction:column;gap:2px;max-height:min(70vh,520px);overflow-y:auto;text-align:left}
   .tools-dropdown a{display:block;width:100%;white-space:normal;border-radius:9px;padding:9px 12px;font-size:14px;line-height:1.4;color:#000000;text-decoration:none;font-weight:600;box-shadow:none}
@@ -492,7 +492,8 @@
     .site-nav a{font-size:14px;padding:10px 12px;border-radius:9px;width:100%}
     .nav-tools{display:flex;flex-wrap:wrap;width:100%;align-items:stretch}
     .nav-tools .nav-tools-link{flex:1 1 auto;width:auto}
-    .nav-tools-toggle{font-size:14px;padding:10px 12px;border-radius:9px;width:auto;flex:0 0 auto;justify-content:center}
+    .nav-tools-toggle{width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border-radius:0;background:transparent;border:none;flex:0 0 44px;align-self:center;display:flex;align-items:center;justify-content:center;box-shadow:none}
+    .nav-tools-caret{font-size:28px;font-weight:900;color:#000000;line-height:1}
     .tools-dropdown{position:static;flex:1 1 100%;min-width:0;max-width:none;width:100%;max-height:none;overflow:visible;box-shadow:none;border:none;border-radius:0;padding:4px 0 4px 14px;background:#ffffff}
     .tools-dropdown a{font-size:14px;padding:9px 12px;width:100%}
     .nav-tools:hover .tools-dropdown,.nav-tools:focus-within .tools-dropdown{display:none}
@@ -603,7 +604,6 @@
         <a class="nav-tools-link" href="#/tools">Tools</a>
         <button class="nav-tools-toggle" id="toolsToggle" type="button" aria-label="Show the list of tools" aria-haspopup="true" aria-expanded="false" aria-controls="toolsDropdown"><span class="nav-tools-caret" aria-hidden="true">&#9662;</span></button>
         <div class="tools-dropdown" id="toolsDropdown">
-          <a href="#/tools">All Tools</a>
           <a href="#/">Image AI Remover</a>
           <a href="#/image-dimensions-editor">Image Dimensions Editor</a>
           <a href="#/image-file-optimizer">Image File Optimizer</a>
