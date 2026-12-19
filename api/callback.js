@@ -12,11 +12,11 @@ module.exports = async (req, res) => {
   function page(status, payload) {
     const message = "authorization:github:" + status + ":" + JSON.stringify(payload);
     res.setHeader("Content-Type", "text/html; charset=utf-8");
-    res.setHeader("Set-Cookie", "decap_oauth_state=; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=0");
+    res.setHeader("Set-Cookie", "decap_oauth_state=; Path=/; Domain=.imageairemover.com; HttpOnly; Secure; SameSite=Lax; Max-Age=0");
     res.status(200).send(
       "<!doctype html><html><body><script>" +
       "(function(){function send(e){" +
-      "if(e.origin!==window.location.origin)return;" +
+      "if(e.origin!=='https://www.imageairemover.com'&&e.origin!=='https://imageairemover.com')return;" +
       "window.opener.postMessage(" + JSON.stringify(message) + ",e.origin);" +
       "window.removeEventListener('message',send,false);}" +
       "window.addEventListener('message',send,false);" +
@@ -33,7 +33,7 @@ module.exports = async (req, res) => {
     const r = await fetch("https://github.com/login/oauth/access_token", {
       method: "POST",
       headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({ client_id: clientId, client_secret: clientSecret, code: code }),
+      body: JSON.stringify({ client_id: clientId, client_secret: clientSecret, code: code, redirect_uri: "https://imageairemover.com/api/callback" }),
     });
     const data = await r.json();
     if (!data.access_token) return page("error", { message: data.error_description || "GitHub did not return a token." });
