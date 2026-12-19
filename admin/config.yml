@@ -1,0 +1,45 @@
+backend:
+  name: github
+  repo: ahmedrazaqureshii/Image-Ai-Remover
+  branch: main
+  base_url: https://imageairemover.com
+  auth_endpoint: api/auth
+site_url: https://imageairemover.com
+display_url: https://imageairemover.com
+media_folder: assets/uploads
+public_folder: /assets/uploads
+collections:
+  - name: guides
+    label: Guides
+    folder: content/guides
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "SEO title", name: "title", widget: "string" }
+      - { label: "Meta description", name: "description", widget: "text" }
+      - { label: "Slug (URL, do not change for live guides)", name: "slug", widget: "string" }
+      - { label: "Path (do not change for live guides)", name: "path", widget: "string" }
+      - label: "FAQs"
+        name: "faqs"
+        widget: "list"
+        fields:
+          - { label: "Question", name: "question", widget: "string" }
+          - { label: "Answer", name: "answer", widget: "text" }
+      - { label: "Body text", name: "body", widget: "markdown" }
+  - name: pages
+    label: Pages and Tools
+    folder: content/pages
+    create: false
+    slug: "{{slug}}"
+    fields:
+      - { label: "SEO title", name: "title", widget: "string" }
+      - { label: "Meta description", name: "description", widget: "text" }
+      - { label: "Slug (URL, do not change)", name: "slug", widget: "string" }
+      - { label: "Path (do not change)", name: "path", widget: "string" }
+      - label: "FAQs"
+        name: "faqs"
+        widget: "list"
+        fields:
+          - { label: "Question", name: "question", widget: "string" }
+          - { label: "Answer", name: "answer", widget: "text" }
+      - { label: "Body text (tool code is not in this file, so editing here cannot break the tool)", name: "body", widget: "markdown" }
