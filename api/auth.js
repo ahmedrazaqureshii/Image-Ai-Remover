@@ -9,7 +9,7 @@ module.exports = (req, res) => {
     return;
   }
   const state = crypto.randomBytes(16).toString("hex");
-  res.setHeader("Set-Cookie", "decap_oauth_state=" + state + "; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=600");
+  res.setHeader("Set-Cookie", "decap_oauth_state=" + state + "; Path=/; Domain=.imageairemover.com; HttpOnly; Secure; SameSite=Lax; Max-Age=600");
   const params = new URLSearchParams({
     client_id: clientId,
     redirect_uri: "https://imageairemover.com/api/callback",
