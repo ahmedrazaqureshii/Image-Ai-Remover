@@ -2,10 +2,10 @@ backend:
   name: github
   repo: ahmedrazaqureshii/Image-Ai-Remover
   branch: main
-  base_url: https://imageairemover.com
+  base_url: https://www.imageairemover.com
   auth_endpoint: api/auth
 site_url: https://imageairemover.com
-display_url: https://imageairemover.com
+display_url: https://www.imageairemover.com
 media_folder: assets/uploads
 public_folder: /assets/uploads
 collections:
