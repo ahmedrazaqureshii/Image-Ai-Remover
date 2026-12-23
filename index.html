@@ -606,6 +606,13 @@
   .tool-link-card span{display:block;margin-top:6px;font-size:14.5px;line-height:1.6;color:#ffffff}
   .tool-link-card .tool-link-btn{display:inline-block;margin-top:14px;background:#ffffff;color:#000000;border-radius:999px;padding:11px 20px;font-weight:800;font-size:14.5px}
   @media(max-width:480px){.tool-link-card{padding:16px 14px;margin-top:12px}.tool-link-card strong{font-size:17px}}
+
+  /* Full width header and footer, edge to edge */
+  .wrap{overflow-x:visible;padding-top:0;padding-bottom:0}
+  .site-header{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);border-radius:0;padding-left:max(20px,calc((100vw - 1040px)/2));padding-right:max(20px,calc((100vw - 1040px)/2))}
+  .site-footer{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);margin-bottom:0;border-radius:0;padding-left:max(20px,calc((100vw - 1040px)/2));padding-right:max(20px,calc((100vw - 1040px)/2))}
+  @media(max-width:640px){.wrap{padding-top:0;padding-bottom:0}}
+  @media(max-width:480px){.wrap{padding-top:0;padding-bottom:0}.site-header{border-radius:0;padding-left:16px;padding-right:16px}.site-footer{border-radius:0;padding-left:16px;padding-right:16px}}
 </style>
 </head>
 <body>
